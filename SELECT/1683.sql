@@ -1,0 +1,1 @@
+select tweet_id from Tweets from where length(content)>15;
