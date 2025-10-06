@@ -1,0 +1,1 @@
+select q.product_name,w.year,w.price from Sales as w inner join Product as q on q.product_id=w.product_id;

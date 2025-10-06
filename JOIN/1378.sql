@@ -1,0 +1,1 @@
+select Q.unique_id,E.name from Employees as E left join EmployeeUNI as Q on Q.id=E.id;
